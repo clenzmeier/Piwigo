@@ -30,4 +30,14 @@ class PwgSession implements SessionHandlerInterface {
   {
     return pwg_session_gc();
   }
+
+  public function create_sid(): string
+  {
+    return session_create_id();
+  }
+
+  public function validateId(string $id): bool
+  {
+    return session_validateId();
+  }
 }
