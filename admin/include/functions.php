@@ -1480,7 +1480,7 @@ SELECT MAX(`rank`) AS max_rank
   }
 
   $insert = array(
-    'name' => $category_name,
+    'name' => '`'.$category_name.'`',
     'rank' => $rank,
     'global_rank' => 0,
     );
